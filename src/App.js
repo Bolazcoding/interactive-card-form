@@ -1,25 +1,29 @@
-import logo from './logo.svg';
-import './App.css';
+import { useState } from "react";
+import "./App.css";
+import FormData from "./component/cardForm";
+import FrontCard from "./component/cardDisplay";
 
-function App() {
+export default function App() {
+  const [cardData, setCardData] = useState({
+    name: "",
+    number: "",
+    month: "",
+    year: "",
+    cvc: "",
+  });
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="container">
+      <div className="forms">
+        {/* <img
+          className="background1"
+          src={background1}
+          alt="purple-gradient-bg"
+        /> */}
+        <div className="background1"></div>
+        <FormData cardData={cardData} setCardData={setCardData} />
+      </div>
+      <FrontCard cardData={cardData} />
     </div>
   );
 }
-
-export default App;

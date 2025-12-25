@@ -1,38 +1,406 @@
-.App {
-  text-align: center;
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+:root {
+  --Linear-gradient-input: hsl(249, 99%, 64%) to hsl(278, 94%, 30%);
+  --Red-400-errors: hsl(0, 100%, 66%);
+
+  --White: hsl(0, 100%, 100%);
+  --Gray-200: hsl(270, 3%, 87%);
+  --Gray-400: hsl(212, 12%, 71%);
+  --Purple-950: hsl(278, 68%, 11%);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+html {
+  font-size: 62.5%;
 }
 
-.App-header {
-  background-color: #282c34;
+body {
+  font-family: "Space Grotesk", sans-serif;
+  height: 100vh;
+  position: relative;
+}
+
+button {
+  font-family: "Space Grotesk", sans-serif;
+  position: relative;
+}
+
+.container {
+  height: 100vh;
+}
+
+.front_card {
+  background-image: url(./images/bg-card-front.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 1rem;
+  position: absolute;
+  bottom: 36rem;
+  left: 15rem;
+  width: 40rem;
+  height: 22rem;
+  padding: 3rem;
+  z-index: 2;
+}
+
+.back_card {
+  background-image: url(./images/bg-card-back.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 1rem;
+  position: absolute;
+  bottom: 10rem;
+  left: 22rem;
+  width: 40rem;
+  height: 22rem;
+  padding: 3rem;
+  z-index: 2;
+}
+
+.forms {
+  display: flex;
+  align-items: center;
+}
+
+.background1 {
+  background-image: url(./images/bg-main-desktop.png);
+  background-size: cover;
   min-height: 100vh;
+  width: 45%;
+}
+
+.form-container {
+  background-color: var(--White);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.the-form {
   display: flex;
   flex-direction: column;
+  max-width: 34rem;
+}
+
+.labelName {
+  text-transform: uppercase;
+  color: var(--Purple-950);
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.1rem;
+}
+
+.labelMargin {
+  margin-top: 1.2rem;
+}
+
+.input {
+  font-family: "Space Grotesk", sans-serif;
+  padding: 1rem;
+  margin-top: 0.8rem;
+  border: 1px solid var(--Gray-400);
+  border-radius: 0.6rem;
+  cursor: pointer;
+}
+
+.input::placeholder {
+  font-family: "Space Grotesk", sans-serif;
+  color: var(--Gray-400);
+  /* border: 1px solid var(--Linear-gradient-input); */
+}
+
+.date-input {
+  width: 45%;
+  margin-top: 0 !important;
+}
+
+.date-input:nth-child(2) {
+  margin-left: 0.8rem;
+}
+
+.datecvc-label {
+  display: flex;
+  gap: 2.5rem;
+}
+
+.datecvc {
+  display: flex;
+  margin-top: 1rem;
+}
+
+.cvc-input {
+  margin-top: 0 !important;
+}
+
+.datecvcErrMsg {
+  gap: 5.5rem;
+  color: var(--Red-400-errors);
+  font-size: 1.15rem;
+  margin-top: 0.8rem;
+}
+
+.btn {
+  background-color: var(--Purple-950);
+  color: var(--White);
+  margin-top: 2rem;
+  padding: 1rem 2rem;
+  font-size: 1.6rem;
+  border: none;
+  border-radius: 0.4rem;
+  cursor: pointer;
+}
+
+.cardNumber {
+  font-weight: 500;
+  font-size: 2rem;
+  color: var(--White);
+  letter-spacing: 0.6rem;
+  margin-top: 5rem;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  margin-top: 2rem;
 }
 
-.App-link {
-  color: #61dafb;
+.cardName {
+  font-size: 1.4rem;
+  color: var(--White);
+  letter-spacing: 0.2rem;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.cardDate {
+  font-size: 1.4rem;
+  color: var(--White);
+}
+
+.cardCvc {
+  font-size: 1.4rem;
+  color: var(--White);
+  letter-spacing: 0.2rem;
+  margin-left: 29rem;
+  margin-top: 7rem;
+}
+.success_container {
+  max-width: 34rem;
+  display: flex;
+  /* display: none; */
+  flex-direction: column;
+  align-items: center;
+  width: 50%;
+}
+
+.success {
+  font-size: 2.4rem;
+  color: var(--Purple-950);
+  text-transform: uppercase;
+  letter-spacing: 0.2rem;
+  margin-top: 2rem;
+}
+
+.success_text {
+  font-size: 1.3rem;
+  color: var(--Gray-400);
+  margin-top: 2rem;
+}
+
+.btn_success {
+  width: 100%;
+}
+
+/* // 1230px */
+@media screen and (max-width: 76.875em) {
+  html {
+    font-size: 55%;
   }
-  to {
-    transform: rotate(360deg);
+  .front_card {
+    bottom: 42rem;
+    left: 11rem;
+  }
+
+  .back_card {
+    bottom: 12rem;
+    left: 16rem;
+    width: 40rem;
+    height: 22rem;
+    padding: 3rem;
+  }
+}
+
+/* // 1000px */
+@media screen and (max-width: 62.5em) {
+  html {
+    font-size: 50%;
+  }
+
+  .front_card {
+    bottom: 48rem;
+    left: 7rem;
+  }
+
+  .back_card {
+    bottom: 16rem;
+    left: 11rem;
+  }
+}
+
+@media screen and (max-width: 53.125em) {
+  html {
+    font-size: 55%;
+  }
+
+  .forms {
+    flex-direction: column;
+    gap: 15rem;
+  }
+
+  .background1 {
+    background-image: url(./images//bg-main-mobile.png);
+    min-height: 35vh;
+    width: 100%;
+  }
+
+  .front_card {
+    bottom: 35.5rem;
+    left: 18rem;
+    z-index: 3;
+  }
+
+  .back_card {
+    bottom: 48rem;
+    left: 28rem;
+    width: 40rem;
+    height: 22rem;
+    padding: 3rem;
+  }
+}
+
+@media screen and (max-width: 40.625em) {
+  .front_card {
+    bottom: 38.7rem;
+    left: 18rem;
+    width: 35rem;
+    height: 20rem;
+    padding: 2.5rem;
+  }
+
+  .back_card {
+    bottom: 50rem;
+    left: 28rem;
+    width: 35rem;
+    height: 20rem;
+  }
+
+  .cardNumber {
+    margin-top: 3rem;
+    letter-spacing: 0.35rem;
+  }
+
+  .cardCvc {
+    margin-left: 26rem;
+    margin-top: 6.1rem;
+  }
+}
+
+@media screen and (max-width: 36.25em) {
+  .front_card {
+    left: 8rem;
+  }
+
+  .back_card {
+    left: 18rem;
+  }
+}
+
+/* // 480px */
+@media screen and (max-width: 30em) {
+  .front_card {
+    width: 33rem;
+    height: 18rem;
+    left: 5rem;
+  }
+
+  .back_card {
+    width: 33rem;
+    height: 18rem;
+    left: 10rem;
+  }
+
+  .cardNumber {
+    margin-top: 2.5rem;
+    letter-spacing: 0.3rem;
+  }
+
+  .cardCvc {
+    margin-left: 23rem;
+    margin-top: 5.1rem;
+  }
+
+  .card {
+    margin-top: 1.5rem;
+  }
+}
+
+/* // 390px */
+@media screen and (max-width: 24.6875em) {
+  html {
+    font-size: 50%;
+  }
+
+  .background1 {
+    min-height: 32vh;
+  }
+
+  .forms {
+    gap: 12rem;
+  }
+
+  .front_card {
+    bottom: 50.9rem;
+    width: 28rem;
+    height: 16rem;
+    left: 2rem;
+    padding: 2.2rem;
+  }
+
+  .back_card {
+    bottom: 60rem;
+    width: 28rem;
+    height: 16rem;
+    left: 7rem;
+  }
+
+  .cardNumber {
+    font-size: 1.7rem;
+    margin-top: 2rem;
+    letter-spacing: 0.25rem;
+  }
+
+  .card {
+    margin-top: 1rem;
+  }
+
+  .card_logo {
+    width: 35%;
+  }
+
+  .cardCvc {
+    margin-left: 19.5rem;
+    margin-top: 4.1rem;
+  }
+
+  .cardName,
+  .cardDate,
+  .cardCvc {
+    font-size: 1.25rem;
   }
 }
