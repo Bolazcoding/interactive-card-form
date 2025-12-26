@@ -218,7 +218,7 @@ button {
 }
 
 /* // 1230px */
-@media screen and (max-width: 76.875em) {
+@media (max-width: 76.875em) {
   html {
     font-size: 55%;
   }
@@ -237,7 +237,7 @@ button {
 }
 
 /* // 1000px */
-@media screen and (max-width: 62.5em) {
+@media (max-width: 62.5em) {
   html {
     font-size: 50%;
   }
@@ -253,7 +253,7 @@ button {
   }
 }
 
-@media screen and (max-width: 53.125em) {
+@media (max-width: 53.125em) {
   html {
     font-size: 55%;
   }
@@ -270,13 +270,13 @@ button {
   }
 
   .front_card {
-    bottom: 35.5rem;
+    bottom: 44.5rem;
     left: 18rem;
     z-index: 3;
   }
 
   .back_card {
-    bottom: 48rem;
+    bottom: 57rem;
     left: 28rem;
     width: 40rem;
     height: 22rem;
@@ -284,9 +284,9 @@ button {
   }
 }
 
-@media screen and (max-width: 40.625em) {
+@media (max-width: 40.625em) {
   .front_card {
-    bottom: 38.7rem;
+    bottom: 48.6rem;
     left: 18rem;
     width: 35rem;
     height: 20rem;
@@ -294,7 +294,7 @@ button {
   }
 
   .back_card {
-    bottom: 50rem;
+    bottom: 60rem;
     left: 28rem;
     width: 35rem;
     height: 20rem;
@@ -311,7 +311,7 @@ button {
   }
 }
 
-@media screen and (max-width: 36.25em) {
+@media (max-width: 36.25em) {
   .front_card {
     left: 8rem;
   }
@@ -322,7 +322,7 @@ button {
 }
 
 /* // 480px */
-@media screen and (max-width: 30em) {
+@media (max-width: 30em) {
   .front_card {
     width: 33rem;
     height: 18rem;
@@ -350,8 +350,19 @@ button {
   }
 }
 
+/* // 420px */
+@media (max-width: 26.25em) {
+  .front_card {
+    bottom: 60rem;
+  }
+
+  .back_card {
+    bottom: 70rem;
+  }
+}
+
 /* // 390px */
-@media screen and (max-width: 24.6875em) {
+@media (max-width: 24.6875em) {
   html {
     font-size: 50%;
   }
